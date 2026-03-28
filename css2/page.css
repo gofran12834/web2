@@ -1,0 +1,58 @@
+.h-screen{
+    height: 100vh;
+}
+.first-section{
+    background-image:url(/image/it.jpg) ;
+    background-repeat: no-repeat; 
+    background-position: center;
+    background-size: cover;
+}
+.center{
+    display:flex;
+    justify-content: center;
+   align-items: center;
+    color: white;
+    flex-direction: column;
+}
+.titel{
+text-transform: capitalize; 
+font-size: 50px;
+text-align: center;
+margin-top: 50px;
+}
+.paragraph{
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom:10px; 
+
+}
+.middel-card{
+    display: flex;
+    flex-wrap: wrap;
+    width: 450px;
+    backdrop-filter: blur(20px);
+    padding: 10px;
+    margin-top: 20px;
+
+}
+.middel-card div{
+    height: 150px;
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.middel-card div{
+    margin: 0%;
+}
+.middel-card div img{
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+.icons{
+    padding: 10px;
+    font-size: 20px;
+    
+}
